@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SAT Academy | Select Learning Path</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-black text-white h-screen overflow-hidden flex flex-col">
+
+    <nav class="fixed top-0 w-full z-50 glass-panel border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <a href="index.html" class="flex items-center gap-3 group">
+                <img src="firm_name_logo.png" alt="SATs" class="h-8 w-auto opacity-90 group-hover:opacity-100 transition">
+                <span class="text-xl font-bold tracking-wider text-white">SAT Academy</span>
+            </a>
+            <a href="index.html" class="text-gray-400 hover:text-white transition"><i data-lucide="x" class="w-6 h-6"></i></a>
+        </div>
+    </nav>
+
+    <main class="flex-grow flex flex-col items-center justify-center relative px-6">
+        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] bg-purple-900/20 rounded-full blur-[120px] pointer-events-none"></div>
+
+        <div class="relative z-10 w-full max-w-lg text-center reveal active">
+            <i data-lucide="graduation-cap" class="w-16 h-16 text-purple-500 mx-auto mb-6"></i>
+            <h1 class="text-4xl md:text-5xl font-bold mb-4 tracking-tight">Select Learning Path</h1>
+            <p class="text-gray-400 mb-10">Choose a specialized module to begin your journey.</p>
+
+            <div class="glass-panel p-2 rounded-2xl border border-white/20 relative">
+                <select id="course-selector" class="w-full bg-transparent text-white p-4 outline-none appearance-none cursor-pointer text-lg font-medium">
+                    <option value="" disabled selected>-- Choose a Module --</option>
+                    <option value="ai-ml-courses.html" class="bg-black">Full AI/ML Pipeline Course</option>
+                    <option value="ai-ml-courses.html#predictive" class="bg-black">Predictive Maintenance</option>
+                </select>
+                <div class="absolute right-6 top-1/2 -translate-y-1/2 pointer-events-none text-purple-400">
+                    <i data-lucide="chevron-down"></i>
+                </div>
+            </div>
+
+            <button onclick="launchCourse()" class="mt-8 w-full bg-purple-600 hover:bg-purple-500 text-white font-bold py-4 rounded-xl transition duration-300 shadow-[0_0_30px_rgba(168,85,247,0.3)] flex items-center justify-center gap-2">
+                Launch Module <i data-lucide="arrow-right" class="w-5 h-5"></i>
+            </button>
+        </div>
+    </main>
+
+    <script>
+        // Initialize Icons
+        if (window.lucide) lucide.createIcons();
+
+        function launchCourse() {
+            const selector = document.getElementById('course-selector');
+            const value = selector.value;
+            
+            if (value) {
+                // Add a fade-out effect
+                document.body.style.opacity = '0';
+                document.body.style.transition = 'opacity 0.5s ease';
+                
+                setTimeout(() => {
+                    window.location.href = value;
+                }, 500);
+            } else {
+                alert("Please select a module first.");
+            }
+        }
+    </script>
+
+</body>
+</html>

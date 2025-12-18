@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Light Source (1 Sun) | SAT Solutions</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .hero-text { font-size: clamp(2.5rem, 5vw, 6rem); line-height: 1.1; }
+        
+        /* Bento Grid Layout */
+        .bento-grid {
+            display: grid;
+            grid-template-columns: repeat(1, 1fr);
+            gap: 1.5rem;
+        }
+        @media (min-width: 768px) {
+            .bento-grid { grid-template-columns: repeat(2, 1fr); }
+        }
+        @media (min-width: 1024px) {
+            .bento-grid { grid-template-columns: repeat(3, 1fr); }
+        }
+        
+        .col-span-md-2 { grid-column: span 1; }
+        @media (min-width: 768px) { .col-span-md-2 { grid-column: span 2; } }
+    </style>
+</head>
+<body class="bg-black text-white">
+
+    <nav class="fixed top-0 w-full z-50 glass-panel border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
+            <a href="index.html" class="flex items-center gap-2">
+                <img src="firm_name_logo.png" alt="SATs" class="h-6">
+                <span class="font-bold">SAT Solutions</span>
+            </a>
+            <a href="services.html" class="text-xs uppercase tracking-widest text-gray-400 hover:text-white">All Products</a>
+        </div>
+    </nav>
+
+    <section class="min-h-screen flex flex-col justify-center items-center text-center relative pt-24 px-4">
+        <span class="text-yellow-100 tracking-widest uppercase mb-4 animate-pulse text-sm font-bold bg-yellow-600/20 px-3 py-1 rounded-full border border-yellow-500/30">1 Sun Standard</span>
+        <h1 class="hero-text font-bold mb-6 tracking-tighter">
+            Programmable <br> <span class="text-transparent bg-clip-text bg-gradient-to-r from-yellow-200 via-white to-yellow-400 drop-shadow-[0_0_15px_rgba(253,224,71,0.5)]">Light Source.</span>
+        </h1>
+        <p class="text-xl text-gray-400 mb-10 max-w-2xl mx-auto leading-relaxed">
+            1000 Watt/m². 6500K Daylight. The ultimate reference for Photovoltaic and Semiconductor testing.
+        </p>
+        
+        <div class="w-full max-w-4xl h-80 md:h-[500px] bg-gradient-to-b from-gray-900 to-black rounded-xl flex items-center justify-center border border-white/10 shadow-[0_0_100px_rgba(255,255,255,0.15)] relative overflow-hidden group">
+            <div class="absolute inset-0 bg-[radial-gradient(circle_at_center,_var(--tw-gradient-stops))] from-white/20 via-yellow-900/10 to-transparent opacity-50 group-hover:opacity-70 transition duration-1000"></div>
+            
+            <div class="relative z-10 flex flex-col items-center">
+                <div class="w-40 h-40 rounded-full bg-white shadow-[0_0_60px_rgba(255,255,255,0.8)] flex items-center justify-center mb-6 animate-pulse">
+                     <i data-lucide="sun" class="w-20 h-20 text-yellow-500"></i>
+                </div>
+                <span class="bg-black/80 px-6 py-3 rounded-full backdrop-blur border border-yellow-500/20 text-yellow-100">
+                    Intensity: 1000 W/m²
+                </span>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 px-6 max-w-4xl mx-auto text-center reveal">
+        <h2 class="text-3xl md:text-5xl font-bold mb-8">Daylight on <span class="text-gradient">Command.</span></h2>
+        <p class="text-lg md:text-xl text-gray-300 leading-relaxed">
+            In research, consistency is everything. The SATs Light Source delivers a stable, daylight-like illumination (6500K) with fully programmable intensity. Replicate exact environmental conditions inside your lab, anytime.
+        </p>
+    </section>
+
+    <section class="bg-zinc-900/30 border-y border-white/5 py-24">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="text-4xl font-bold mb-16 text-center">Key Specifications</h2>
+            
+            <div class="bento-grid">
+                
+                <div class="glass-panel p-8 rounded-2xl hover:border-yellow-500/50 transition duration-300 reveal col-span-md-2 relative overflow-hidden">
+                    <div class="absolute right-0 top-0 p-32 bg-yellow-500/10 rounded-full blur-3xl -mr-16 -mt-16"></div>
+                    <i data-lucide="zap" class="text-yellow-400 mb-4 h-10 w-10"></i>
+                    <h3 class="text-2xl font-bold mb-2 text-white">Adjustable Intensity</h3>
+                    <p class="text-gray-400 text-sm mb-4 leading-relaxed max-w-lg">
+                        Fine-tune light output up to <span class="text-white font-bold">1000 Watt/m²</span> (1 Sun) to match specific testing conditions.
+                    </p>
+                    <div class="w-full bg-gray-700 h-1 mt-4 rounded-full overflow-hidden">
+                        <div class="bg-gradient-to-r from-yellow-600 to-white h-full w-3/4"></div>
+                    </div>
+                </div>
+
+                <div class="glass-panel p-8 rounded-2xl hover:border-blue-400/50 transition duration-300 reveal">
+                    <i data-lucide="thermometer-sun" class="text-blue-400 mb-4 h-10 w-10"></i>
+                    <h3 class="text-xl font-bold mb-3 text-white">6500K Temperature</h3>
+                    <p class="text-gray-300 text-sm leading-relaxed">
+                        Provides a bright, daylight-like illumination essential for accurate color rendering and PV response.
+                    </p>
+                </div>
+
+                <div class="glass-panel p-8 rounded-2xl hover:border-green-500/50 transition duration-300 reveal">
+                    <i data-lucide="cpu" class="text-green-400 mb-4 h-10 w-10"></i>
+                    <h3 class="text-xl font-bold mb-3 text-white">Programmable Interface</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        Easily program the light source to suit different testing protocols. Set ramps, holds, and cycles.
+                    </p>
+                </div>
+
+                <div class="glass-panel p-8 rounded-2xl hover:border-red-500/50 transition duration-300 reveal">
+                    <i data-lucide="activity" class="text-red-400 mb-4 h-10 w-10"></i>
+                    <h3 class="text-xl font-bold mb-3 text-white">Pulse Mode</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        Includes an option for pulsing, enhancing versatility for transient response analysis.
+                    </p>
+                </div>
+
+                <div class="glass-panel p-8 rounded-2xl hover:border-white/50 transition duration-300 reveal col-span-md-2">
+                    <i data-lucide="box" class="text-white mb-4 h-10 w-10"></i>
+                    <h3 class="text-xl font-bold mb-3 text-white">Compact & User-Friendly</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        Space-saving design that is simple to operate, reducing the learning curve. Easy integration into gloveboxes or existing optical benches.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 px-6 max-w-7xl mx-auto">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center reveal">
+            <div>
+                <span class="text-yellow-400 tracking-widest uppercase text-sm font-bold mb-2 block">Industry Standard</span>
+                <h2 class="text-4xl font-bold mb-6">Applications</h2>
+                <p class="text-gray-400 mb-8 text-lg">
+                    The backbone of Photovoltaic and Material Science labs.
+                </p>
+                <div class="space-y-6">
+                    <div class="flex gap-4 group">
+                        <div class="bg-yellow-900/30 p-3 rounded-lg text-yellow-400 h-fit group-hover:bg-yellow-900/50 transition"><i data-lucide="sun-medium"></i></div>
+                        <div>
+                            <h4 class="text-white font-bold">Photovoltaic Testing</h4>
+                            <p class="text-gray-400 text-sm">Standard 1-Sun testing for solar cell efficiency and durability.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-4 group">
+                        <div class="bg-blue-900/30 p-3 rounded-lg text-blue-400 h-fit group-hover:bg-blue-900/50 transition"><i data-lucide="microscope"></i></div>
+                        <div>
+                            <h4 class="text-white font-bold">Semiconductor R&D</h4>
+                            <p class="text-gray-400 text-sm">Photo-response analysis of new semiconductor materials.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-4 group">
+                        <div class="bg-purple-900/30 p-3 rounded-lg text-purple-400 h-fit group-hover:bg-purple-900/50 transition"><i data-lucide="flask-round"></i></div>
+                        <div>
+                            <h4 class="text-white font-bold">General Lab Analysis</h4>
+                            <p class="text-gray-400 text-sm">Consistent illumination for optical characterization.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="h-[500px] glass-panel rounded-xl border border-white/10 flex items-center justify-center relative overflow-hidden group">
+                 <div class="absolute inset-0 bg-gradient-to-tr from-gray-900 to-black"></div>
+                 
+                 
+                 <div class="relative z-10 text-center">
+                    <div class="relative w-full max-w-xs mx-auto mb-6 bg-black border border-gray-700 rounded-lg p-4 font-mono text-left">
+                        <div class="flex justify-between text-xs text-gray-500 mb-2">
+                            <span>MODE: CONTINUOUS</span>
+                            <span class="text-green-500">ACTIVE</span>
+                        </div>
+                        <div class="text-3xl text-yellow-400 font-bold mb-1">1000 W/m²</div>
+                        <div class="text-xs text-gray-400">INTENSITY SETPOINT</div>
+                    </div>
+                    <span class="text-gray-300 font-mono text-sm">Interface Preview</span>
+                 </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 px-6 max-w-7xl mx-auto border-t border-white/5">
+        <h3 class="text-2xl font-bold mb-6">Works well with</h3>
+        <div id="recommendation-engine"></div>
+    </section>
+
+    <section class="py-20 bg-zinc-900/20 text-center" id="inquiry">
+        <div class="max-w-3xl mx-auto px-6">
+            <h2 class="text-3xl font-bold mb-4">Illuminate your Research</h2>
+            <p class="text-gray-400 mb-8">Contact us for spectral data sheets and pulsing configuration options.</p>
+            
+            <div class="glass-panel p-8 rounded-xl text-left">
+                <div class="border-2 border-dashed border-white/10 rounded-lg h-64 flex flex-col items-center justify-center bg-black/50 text-gray-500 hover:border-yellow-500/50 transition cursor-pointer">
+                    <i data-lucide="file-text" class="w-10 h-10 mb-2 opacity-50"></i>
+                    <span>Google Form Embed Area</span>
+                 </div>
+            </div>
+        </div>
+    </section>
+
+    <div id="footer-container"></div>
+    <script src="main.js"></script>
+</body>
+</html>

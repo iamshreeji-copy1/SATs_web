@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sample Holder | SAT Solutions</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .hero-text { font-size: clamp(2.5rem, 5vw, 6rem); line-height: 1.1; }
+        
+        /* Bento Grid Layout */
+        .bento-grid {
+            display: grid;
+            grid-template-columns: repeat(1, 1fr);
+            gap: 1.5rem;
+        }
+        @media (min-width: 768px) {
+            .bento-grid { grid-template-columns: repeat(2, 1fr); }
+        }
+        @media (min-width: 1024px) {
+            .bento-grid { grid-template-columns: repeat(3, 1fr); }
+        }
+        
+        .col-span-md-2 { grid-column: span 1; }
+        @media (min-width: 768px) { .col-span-md-2 { grid-column: span 2; } }
+    </style>
+</head>
+<body class="bg-black text-white">
+
+    <nav class="fixed top-0 w-full z-50 glass-panel border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
+            <a href="index.html" class="flex items-center gap-2">
+                <img src="firm_name_logo.png" alt="SATs" class="h-6">
+                <span class="font-bold">SAT Solutions</span>
+            </a>
+            <a href="services.html" class="text-xs uppercase tracking-widest text-gray-400 hover:text-white">All Products</a>
+        </div>
+    </nav>
+
+    <section class="min-h-screen flex flex-col justify-center items-center text-center relative pt-24 px-4">
+        <span class="text-yellow-400 tracking-widest uppercase mb-4 animate-pulse text-sm font-bold">Precision Accessories</span>
+        <h1 class="hero-text font-bold mb-6 tracking-tighter">
+            Sample <br> <span class="text-transparent bg-clip-text bg-gradient-to-r from-yellow-200 via-yellow-400 to-orange-500">Holder.</span>
+        </h1>
+        <p class="text-xl text-gray-400 mb-10 max-w-2xl mx-auto leading-relaxed">
+            Meticulously engineered for Thin Films and Solar Cells. Secure positioning meets advanced pixel switching capabilities.
+        </p>
+        
+        <div class="w-full max-w-4xl h-80 md:h-[500px] bg-gradient-to-b from-gray-900 to-black rounded-xl flex items-center justify-center border border-white/10 shadow-[0_0_60px_rgba(250,204,21,0.15)] relative overflow-hidden group">
+            <div class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1550751827-4bd374c3f58b?q=80&w=2070&auto=format&fit=crop')] bg-cover bg-center opacity-20 grayscale group-hover:scale-105 transition duration-700"></div>
+            
+            <div class="relative z-10 flex flex-col items-center">
+                <div class="w-32 h-32 bg-yellow-900/30 rounded-full flex items-center justify-center shadow-2xl mb-4 border border-yellow-500/30">
+                    <i data-lucide="scan-face" class="w-16 h-16 text-yellow-400"></i>
+                </div>
+                <span class="bg-black/60 px-6 py-3 rounded-full backdrop-blur border border-yellow-500/20 text-yellow-100">
+                    Pixel Switching Ready
+                </span>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 px-6 max-w-4xl mx-auto text-center reveal">
+        <h2 class="text-3xl md:text-5xl font-bold mb-8">Secure the <span class="text-gradient">Unknown.</span></h2>
+        <p class="text-lg md:text-xl text-gray-300 leading-relaxed">
+            Testing fragile thin films requires a delicate touch but a firm grip. Our innovative spring contact protection ensures your measurements are accurate without compromising the physical integrity of your sample.
+        </p>
+    </section>
+
+    <section class="bg-zinc-900/30 border-y border-white/5 py-24">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="text-4xl font-bold mb-16 text-center">Key Specifications</h2>
+            
+            <div class="bento-grid">
+                
+                <div class="glass-panel p-8 rounded-2xl hover:border-yellow-500/50 transition duration-300 reveal col-span-md-2 relative overflow-hidden">
+                    <div class="absolute right-0 top-0 p-32 bg-yellow-500/10 rounded-full blur-3xl -mr-16 -mt-16"></div>
+                    <i data-lucide="mouse-pointer-2" class="text-yellow-400 mb-4 h-10 w-10"></i>
+                    <h3 class="text-2xl font-bold mb-2 text-white">Pixel Switching Capability</h3>
+                    <p class="text-gray-400 text-sm mb-4 leading-relaxed max-w-lg">
+                        Allows selective activation or measurement of specific regions (pixels) of the solar cell or thin film, providing detailed spatial analysis.
+                    </p>
+                </div>
+
+                <div class="glass-panel p-8 rounded-2xl hover:border-cyan-500/50 transition duration-300 reveal">
+                    <i data-lucide="spring" class="text-cyan-400 mb-4 h-10 w-10"></i>
+                    <h3 class="text-xl font-bold mb-3 text-white">Spring Contact Protection</h3>
+                    <p class="text-gray-300 text-sm leading-relaxed">
+                        Designed to protect samples from mechanical stress, minimizing physical damage while maintaining connectivity.
+                    </p>
+                </div>
+
+                <div class="glass-panel p-8 rounded-2xl hover:border-green-500/50 transition duration-300 reveal">
+                    <i data-lucide="shield-lightning" class="text-green-400 mb-4 h-10 w-10"></i>
+                    <h3 class="text-xl font-bold mb-3 text-white">Electrical Safety</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        High-quality insulating materials and proper grounding ensure user safety and noise-free data.
+                    </p>
+                </div>
+
+                <div class="glass-panel p-8 rounded-2xl hover:border-purple-500/50 transition duration-300 reveal">
+                    <i data-lucide="cable" class="text-purple-400 mb-4 h-10 w-10"></i>
+                    <h3 class="text-xl font-bold mb-3 text-white">Versatile Integration</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        Compatible with LCR meters, potentiostats, and optoelectronic equipment.
+                    </p>
+                </div>
+
+                <div class="glass-panel p-8 rounded-2xl hover:border-white/50 transition duration-300 reveal col-span-md-2">
+                    <i data-lucide="layout-grid" class="text-white mb-4 h-10 w-10"></i>
+                    <h3 class="text-xl font-bold mb-3 text-white">User-Friendly Design</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        Simple to use and integrate into existing setups. Whether you are running a quick verification or a long-term durability test, the mechanism is intuitive and robust.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 px-6 max-w-7xl mx-auto">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center reveal">
+            <div>
+                <span class="text-yellow-400 tracking-widest uppercase text-sm font-bold mb-2 block">Versatility</span>
+                <h2 class="text-4xl font-bold mb-6">Critical Applications</h2>
+                <p class="text-gray-400 mb-8 text-lg">
+                    Essential for any lab working with delicate semiconductor materials.
+                </p>
+                <div class="space-y-6">
+                    <div class="flex gap-4 group">
+                        <div class="bg-cyan-900/30 p-3 rounded-lg text-cyan-400 h-fit group-hover:bg-cyan-900/50 transition"><i data-lucide="layers"></i></div>
+                        <div>
+                            <h4 class="text-white font-bold">Thin Film Characterization</h4>
+                            <p class="text-gray-400 text-sm">Precise resistivity and conductivity measurements without scratching the film surface.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-4 group">
+                        <div class="bg-yellow-900/30 p-3 rounded-lg text-yellow-400 h-fit group-hover:bg-yellow-900/50 transition"><i data-lucide="sun-medium"></i></div>
+                        <div>
+                            <h4 class="text-white font-bold">Solar Cell Testing</h4>
+                            <p class="text-gray-400 text-sm">Ideal for evaluating efficiency and pixel-by-pixel performance of PV cells.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-4 group">
+                        <div class="bg-purple-900/30 p-3 rounded-lg text-purple-400 h-fit group-hover:bg-purple-900/50 transition"><i data-lucide="microscope"></i></div>
+                        <div>
+                            <h4 class="text-white font-bold">Semiconductor R&D</h4>
+                            <p class="text-gray-400 text-sm">Accelerate development cycles with reliable, repeatable contact methods.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="h-[500px] glass-panel rounded-xl border border-white/10 flex items-center justify-center relative overflow-hidden group">
+                 <div class="absolute inset-0 bg-gradient-to-tr from-gray-900 to-black"></div>
+                 
+                 
+                 <div class="relative z-10 text-center">
+                    <div class="relative w-40 h-40 mx-auto mb-6 flex items-center justify-center">
+                        <div class="absolute inset-0 border-2 border-yellow-500/20 rounded-lg animate-pulse"></div>
+                        <div class="grid grid-cols-2 gap-2">
+                            <div class="w-4 h-4 bg-yellow-500 rounded-sm animate-pulse"></div>
+                            <div class="w-4 h-4 bg-gray-700 rounded-sm"></div>
+                            <div class="w-4 h-4 bg-gray-700 rounded-sm"></div>
+                            <div class="w-4 h-4 bg-gray-700 rounded-sm"></div>
+                        </div>
+                    </div>
+                    <span class="text-gray-300 font-mono text-sm">Pixel Selection Mode</span>
+                 </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 px-6 max-w-7xl mx-auto border-t border-white/5">
+        <h3 class="text-2xl font-bold mb-6">Compatible With</h3>
+        <div id="recommendation-engine"></div>
+    </section>
+
+    <section class="py-20 bg-zinc-900/20 text-center" id="inquiry">
+        <div class="max-w-3xl mx-auto px-6">
+            <h2 class="text-3xl font-bold mb-4">Secure your Samples</h2>
+            <p class="text-gray-400 mb-8">Contact us to check compatibility with your specific thin film dimensions.</p>
+            
+            <div class="glass-panel p-8 rounded-xl text-left">
+                <div class="border-2 border-dashed border-white/10 rounded-lg h-64 flex flex-col items-center justify-center bg-black/50 text-gray-500 hover:border-yellow-500/50 transition cursor-pointer">
+                    <i data-lucide="file-text" class="w-10 h-10 mb-2 opacity-50"></i>
+                    <span>Google Form Embed Area</span>
+                 </div>
+            </div>
+        </div>
+    </section>
+
+    <div id="footer-container"></div>
+    <script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Low-Temperature Microprobe Station | SAT Solutions</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .hero-text { font-size: clamp(2.5rem, 5vw, 6rem); line-height: 1.1; }
+        
+        /* Custom Grid for Specs */
+        .bento-grid {
+            display: grid;
+            grid-template-columns: repeat(1, 1fr);
+            gap: 1.5rem;
+        }
+        @media (min-width: 768px) {
+            .bento-grid { grid-template-columns: repeat(2, 1fr); }
+        }
+        @media (min-width: 1024px) {
+            .bento-grid { grid-template-columns: repeat(3, 1fr); }
+        }
+    </style>
+</head>
+<body class="bg-black text-white">
+
+    <nav class="fixed top-0 w-full z-50 glass-panel border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
+            <a href="index.html" class="flex items-center gap-2">
+                <img src="firm_name_logo.png" alt="SATs" class="h-6">
+                <span class="font-bold">SAT Solutions</span>
+            </a>
+            <a href="services.html" class="text-xs uppercase tracking-widest text-gray-400 hover:text-white">All Products</a>
+        </div>
+    </nav>
+
+    <section class="min-h-screen flex flex-col justify-center items-center text-center relative pt-24 px-4">
+        <span class="text-cyan-400 tracking-widest uppercase mb-4 animate-pulse text-sm font-bold">New Generation</span>
+        <h1 class="hero-text font-bold mb-6 tracking-tighter">
+            Low-Temperature <br> <span class="text-gradient">Microprobe Station.</span>
+        </h1>
+        <p class="text-xl text-gray-400 mb-10 max-w-2xl mx-auto leading-relaxed">
+            Welcome to the forefront of precision testing and characterization. Engineered to excel in semiconductor research, materials science, and beyond.
+        </p>
+        
+        <div class="w-full max-w-4xl h-80 md:h-[500px] bg-gradient-to-b from-gray-800 to-black rounded-xl flex items-center justify-center border border-white/10 shadow-[0_0_50px_rgba(0,240,255,0.1)] relative overflow-hidden group">
+            <div class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1581093458791-9f3c3900df4b?q=80&w=2070&auto=format&fit=crop')] bg-cover bg-center opacity-40 group-hover:scale-105 transition duration-700"></div>
+            <span class="relative z-10 bg-black/50 px-6 py-3 rounded-full backdrop-blur border border-white/20">Product Visualization</span>
+        </div>
+    </section>
+
+    <section class="py-24 px-6 max-w-4xl mx-auto text-center reveal">
+        <h2 class="text-3xl md:text-5xl font-bold mb-8">Robust Design. <br> Cutting-Edge Tech.</h2>
+        <p class="text-lg md:text-xl text-gray-300 leading-relaxed">
+            This innovative system integrates cutting-edge technology with robust design features to meet the diverse needs of modern laboratories. Whether you are conducting impedance spectroscopy or photo-catalytic characterization, the SATs Micro-Probe Station ensures your data is pristine.
+        </p>
+    </section>
+
+    <section class="bg-zinc-900/30 border-y border-white/5 py-24">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="text-4xl font-bold mb-16 text-center">Key Specifications</h2>
+            
+            <div class="bento-grid">
+                
+                <div class="glass-panel p-8 rounded-2xl hover:border-cyan-500/50 transition duration-300 reveal">
+                    <i data-lucide="thermometer" class="text-cyan-400 mb-4 h-10 w-10"></i>
+                    <h3 class="text-xl font-bold mb-3 text-white">Temperature Versatility</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed mb-4">
+                        Operates flawlessly across a wide range.
+                    </p>
+                    <ul class="text-xs text-gray-300 space-y-2 border-t border-white/10 pt-4">
+                        <li class="flex justify-between"><span>Low Range:</span> <span class="font-bold text-white">-40°C to 120°C (No LN needed)</span></li>
+                        <li class="flex justify-between"><span>High Range:</span> <span class="font-bold text-white">RT to 350°C</span></li>
+                    </ul>
+                </div>
+
+                <div class="glass-panel p-8 rounded-2xl hover:border-cyan-500/50 transition duration-300 reveal">
+                    <i data-lucide="wind" class="text-cyan-400 mb-4 h-10 w-10"></i>
+                    <h3 class="text-xl font-bold mb-3 text-white">Vacuum Compatibility</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        Maintains stability and precision under vacuum conditions up to <strong class="text-white">5×10⁻² Torr</strong>.
+                    </p>
+                    <p class="text-gray-500 text-xs mt-4">Ensures reliable measurements in controlled environments.</p>
+                </div>
+
+                <div class="glass-panel p-8 rounded-2xl hover:border-cyan-500/50 transition duration-300 reveal">
+                    <i data-lucide="zap" class="text-cyan-400 mb-4 h-10 w-10"></i>
+                    <h3 class="text-xl font-bold mb-3 text-white">Electrode Configuration</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        Features <strong class="text-white">four pure tungsten electrodes</strong>, each with a 50-micrometer tip size.
+                    </p>
+                    <p class="text-gray-500 text-xs mt-4">Superior electrical contact for probing various materials.</p>
+                </div>
+
+                <div class="glass-panel p-8 rounded-2xl hover:border-purple-500/50 transition duration-300 reveal">
+                    <i data-lucide="eye" class="text-purple-400 mb-4 h-10 w-10"></i>
+                    <h3 class="text-xl font-bold mb-3 text-white">Optical Characterization</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        Equipped with an upper <strong class="text-white">quartz optical window</strong>, enabling advanced opto-electric and photo-catalytic characterization.
+                    </p>
+                </div>
+
+                <div class="glass-panel p-8 rounded-2xl hover:border-purple-500/50 transition duration-300 reveal">
+                    <i data-lucide="move-3d" class="text-purple-400 mb-4 h-10 w-10"></i>
+                    <h3 class="text-xl font-bold mb-3 text-white">XYZ Positioning</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        Offers precise control in X, Y, and Z directions, facilitating accurate alignment and measurement of microelectronic components.
+                    </p>
+                </div>
+
+                <div class="glass-panel p-8 rounded-2xl hover:border-purple-500/50 transition duration-300 reveal">
+                    <i data-lucide="cable" class="text-purple-400 mb-4 h-10 w-10"></i>
+                    <h3 class="text-xl font-bold mb-3 text-white">Device Compatibility</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed mb-2">
+                        Seamlessly connects with:
+                    </p>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="bg-white/10 px-2 py-1 rounded text-xs">LCR Meters</span>
+                        <span class="bg-white/10 px-2 py-1 rounded text-xs">Potentiostats</span>
+                        <span class="bg-white/10 px-2 py-1 rounded text-xs">Analyzers</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 px-6 max-w-7xl mx-auto">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center reveal">
+            <div>
+                <span class="text-cyan-400 tracking-widest uppercase text-sm font-bold mb-2 block">Use Cases</span>
+                <h2 class="text-4xl font-bold mb-6">Applications & Research</h2>
+                <p class="text-gray-400 mb-6 text-lg">
+                    Widely used in Semiconductor R&D, this station is the bridge between theoretical design and physical reality.
+                </p>
+                <ul class="space-y-4">
+                    <li class="flex items-start gap-3">
+                        <i data-lucide="check-circle-2" class="text-cyan-400 w-6 h-6 shrink-0"></i>
+                        <span class="text-gray-300">Comprehensive electrical characterization.</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <i data-lucide="check-circle-2" class="text-cyan-400 w-6 h-6 shrink-0"></i>
+                        <span class="text-gray-300">Impedance spectroscopy.</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <i data-lucide="check-circle-2" class="text-cyan-400 w-6 h-6 shrink-0"></i>
+                        <span class="text-gray-300">Electrochemical measurements.</span>
+                    </li>
+                </ul>
+            </div>
+            <div class="h-80 bg-gradient-to-br from-purple-900/20 to-black rounded-xl border border-white/10 flex items-center justify-center relative overflow-hidden">
+                 <div class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1532094349884-543bc11b234d?q=80&w=2070&auto=format&fit=crop')] bg-cover opacity-20 grayscale"></div>
+                 <i data-lucide="microscope" class="text-white/20 w-32 h-32 relative z-10"></i>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 px-6 max-w-7xl mx-auto border-t border-white/5">
+        <h3 class="text-2xl font-bold mb-6">See also</h3>
+        <div id="recommendation-engine"></div>
+    </section>
+
+    <section class="py-20 bg-zinc-900/20 text-center" id="inquiry">
+        <div class="max-w-3xl mx-auto px-6">
+            <h2 class="text-3xl font-bold mb-4">Request a Quote</h2>
+            <p class="text-gray-400 mb-8">Customize the electrode configuration or chamber size to fit your lab's needs.</p>
+            
+            <div class="glass-panel p-8 rounded-xl text-left">
+                <div class="border-2 border-dashed border-white/10 rounded-lg h-64 flex flex-col items-center justify-center bg-black/50 text-gray-500">
+                    <i data-lucide="file-text" class="w-10 h-10 mb-2 opacity-50"></i>
+                    <span>Google Form Embed Here</span>
+                    <span class="text-xs mt-2 text-gray-600">(&lt;iframe&gt; code goes here)</span>
+                 </div>
+            </div>
+        </div>
+    </section>
+
+    <div id="footer-container"></div>
+    <script src="main.js"></script>
+</body>
+</html>

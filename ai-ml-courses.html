@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI/ML Courses | SAT Solutions</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .hero-text { font-size: clamp(2.5rem, 5vw, 6rem); line-height: 1.1; }
+        
+        /* Bento Grid Layout */
+        .bento-grid {
+            display: grid;
+            grid-template-columns: repeat(1, 1fr);
+            gap: 1.5rem;
+        }
+        @media (min-width: 768px) {
+            .bento-grid { grid-template-columns: repeat(2, 1fr); }
+        }
+        @media (min-width: 1024px) {
+            .bento-grid { grid-template-columns: repeat(3, 1fr); }
+        }
+        
+        .col-span-md-2 { grid-column: span 1; }
+        @media (min-width: 768px) { .col-span-md-2 { grid-column: span 2; } }
+    </style>
+</head>
+<body class="bg-black text-white">
+
+    <nav class="fixed top-0 w-full z-50 glass-panel border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
+            <a href="index.html" class="flex items-center gap-2">
+                <img src="firm_name_logo.png" alt="SATs" class="h-6">
+                <span class="font-bold">SAT Solutions</span>
+            </a>
+            <a href="services.html" class="text-xs uppercase tracking-widest text-gray-400 hover:text-white">All Services</a>
+        </div>
+    </nav>
+
+    <section class="min-h-screen flex flex-col justify-center items-center text-center relative pt-24 px-4">
+        <span class="text-purple-400 tracking-widest uppercase mb-4 animate-pulse text-sm font-bold">End-to-End Solutions</span>
+        <h1 class="hero-text font-bold mb-6 tracking-tighter">
+            AI & ML <br> <span class="text-transparent bg-clip-text bg-gradient-to-r from-purple-400 via-pink-500 to-red-500">Mastery.</span>
+        </h1>
+        <p class="text-xl text-gray-400 mb-10 max-w-2xl mx-auto leading-relaxed">
+            Meticulously designed for researchers and engineers. Master the pipeline from data acquisition to model deployment in the semiconductor domain.
+        </p>
+        
+        <div class="w-full max-w-4xl h-80 md:h-[500px] bg-gradient-to-b from-purple-900/20 to-black rounded-xl flex items-center justify-center border border-white/10 shadow-[0_0_60px_rgba(168,85,247,0.2)] relative overflow-hidden group">
+            <div class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1558494949-ef526bca4852?q=80&w=2068&auto=format&fit=crop')] bg-cover bg-center opacity-30 mix-blend-screen group-hover:scale-105 transition duration-700"></div>
+            
+            <div class="relative z-10 flex flex-col items-center">
+                <div class="w-32 h-32 bg-purple-900/30 rounded-full flex items-center justify-center shadow-2xl mb-4 border border-purple-500/30 backdrop-blur-md">
+                    <i data-lucide="brain-circuit" class="w-16 h-16 text-purple-400"></i>
+                </div>
+                <span class="bg-black/60 px-6 py-3 rounded-full backdrop-blur border border-purple-500/20 text-purple-100 font-mono text-sm">
+                    model.predict(semiconductor_data)
+                </span>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 px-6 max-w-4xl mx-auto text-center reveal">
+        <h2 class="text-3xl md:text-5xl font-bold mb-8">Bridging <span class="text-gradient">Data & Physics.</span></h2>
+        <p class="text-lg md:text-xl text-gray-300 leading-relaxed">
+            This isn't just a coding bootcamp. It's a specialized curriculum bridging the gap between theoretical AI and practical material science. Learn to build models that understand the physics of your data.
+        </p>
+    </section>
+
+    <section class="bg-zinc-900/30 border-y border-white/5 py-24">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="text-4xl font-bold mb-16 text-center">Course Modules</h2>
+            
+            <div class="bento-grid">
+                
+                <div class="glass-panel p-8 rounded-2xl hover:border-purple-500/50 transition duration-300 reveal col-span-md-2 relative overflow-hidden">
+                    <div class="absolute right-0 top-0 p-32 bg-purple-500/10 rounded-full blur-3xl -mr-16 -mt-16"></div>
+                    <i data-lucide="book-open" class="text-purple-400 mb-4 h-10 w-10"></i>
+                    <h3 class="text-2xl font-bold mb-2 text-white">Comprehensive Curriculum</h3>
+                    <p class="text-gray-400 text-sm mb-4 leading-relaxed max-w-lg">
+                        Covers the entire pipeline: Data preprocessing, Feature Engineering, Model Training, and Evaluation. Tailored specifically for semiconductor research datasets.
+                    </p>
+                </div>
+
+                <div class="glass-panel p-8 rounded-2xl hover:border-cyan-500/50 transition duration-300 reveal">
+                    <i data-lucide="code-2" class="text-cyan-400 mb-4 h-10 w-10"></i>
+                    <h3 class="text-xl font-bold mb-3 text-white">Hands-On Training</h3>
+                    <p class="text-gray-300 text-sm leading-relaxed">
+                        Extensive practical sessions using <span class="text-white font-bold">real-world datasets</span>. Build, test, and deploy actual models during the course.
+                    </p>
+                </div>
+
+                <div class="glass-panel p-8 rounded-2xl hover:border-pink-500/50 transition duration-300 reveal">
+                    <i data-lucide="users" class="text-pink-400 mb-4 h-10 w-10"></i>
+                    <h3 class="text-xl font-bold mb-3 text-white">Expert Instructors</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        Led by professionals with deep dual-expertise in AI architectures and Semiconductor physics.
+                    </p>
+                </div>
+
+                <div class="glass-panel p-8 rounded-2xl hover:border-blue-500/50 transition duration-300 reveal">
+                    <i data-lucide="microscope" class="text-blue-400 mb-4 h-10 w-10"></i>
+                    <h3 class="text-xl font-bold mb-3 text-white">Industry Case Studies</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        Solve real-world problems: Defect detection in wafers, predictive maintenance for vacuum pumps, and more.
+                    </p>
+                </div>
+
+                <div class="glass-panel p-8 rounded-2xl hover:border-white/50 transition duration-300 reveal col-span-md-2">
+                    <i data-lucide="calendar-clock" class="text-white mb-4 h-10 w-10"></i>
+                    <h3 class="text-xl font-bold mb-3 text-white">Flexible Learning</h3>
+                    <div class="flex gap-4 mt-4">
+                        <div class="flex items-center gap-2 bg-white/10 px-4 py-2 rounded-full">
+                            <div class="w-2 h-2 bg-green-500 rounded-full"></div>
+                            <span class="text-xs font-bold">Online Live</span>
+                        </div>
+                        <div class="flex items-center gap-2 bg-white/10 px-4 py-2 rounded-full">
+                            <div class="w-2 h-2 bg-blue-500 rounded-full"></div>
+                            <span class="text-xs font-bold">In-Person</span>
+                        </div>
+                        <div class="flex items-center gap-2 bg-white/10 px-4 py-2 rounded-full">
+                            <div class="w-2 h-2 bg-purple-500 rounded-full"></div>
+                            <span class="text-xs font-bold">Self-Paced</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 px-6 max-w-7xl mx-auto">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center reveal">
+            <div>
+                <span class="text-purple-400 tracking-widest uppercase text-sm font-bold mb-2 block">Skills Gained</span>
+                <h2 class="text-4xl font-bold mb-6">Real-World Impact</h2>
+                <p class="text-gray-400 mb-8 text-lg">
+                    Transform how your lab operates with data-driven insights.
+                </p>
+                <div class="space-y-6">
+                    <div class="flex gap-4 group">
+                        <div class="bg-red-900/30 p-3 rounded-lg text-red-400 h-fit group-hover:bg-red-900/50 transition"><i data-lucide="alert-triangle"></i></div>
+                        <div>
+                            <h4 class="text-white font-bold">Predictive Maintenance</h4>
+                            <p class="text-gray-400 text-sm">Predict equipment failures before they happen to reduce downtime.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-4 group">
+                        <div class="bg-green-900/30 p-3 rounded-lg text-green-400 h-fit group-hover:bg-green-900/50 transition"><i data-lucide="check-circle-2"></i></div>
+                        <div>
+                            <h4 class="text-white font-bold">Quality Control</h4>
+                            <p class="text-gray-400 text-sm">Automated visual inspection algorithms to ensure higher product yields.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-4 group">
+                        <div class="bg-cyan-900/30 p-3 rounded-lg text-cyan-400 h-fit group-hover:bg-cyan-900/50 transition"><i data-lucide="flask-conical"></i></div>
+                        <div>
+                            <h4 class="text-white font-bold">Material Discovery</h4>
+                            <p class="text-gray-400 text-sm">Accelerate the discovery of new compounds using Generative AI models.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-4 group">
+                        <div class="bg-purple-900/30 p-3 rounded-lg text-purple-400 h-fit group-hover:bg-purple-900/50 transition"><i data-lucide="database"></i></div>
+                        <div>
+                            <h4 class="text-white font-bold">Big Data Analysis</h4>
+                            <p class="text-gray-400 text-sm">Handle terabytes of sensor data to extract actionable research insights.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="h-[600px] glass-panel rounded-xl border border-white/10 flex items-center justify-center relative overflow-hidden group">
+                 <div class="absolute inset-0 bg-gradient-to-tr from-purple-900/40 to-black"></div>
+                 <div class="absolute inset-0 p-8 font-mono text-xs text-purple-300 opacity-20 overflow-hidden leading-relaxed">
+                    import tensorflow as tf<br>
+                    from sat_solutions import DataPipeline<br><br>
+                    # Initialize Semiconductor Model<br>
+                    model = tf.keras.Sequential([<br>
+                    &nbsp;&nbsp;tf.keras.layers.Dense(128, activation='relu'),<br>
+                    &nbsp;&nbsp;tf.keras.layers.Dropout(0.2),<br>
+                    &nbsp;&nbsp;tf.keras.layers.Dense(64, activation='relu')<br>
+                    ])<br><br>
+                    # Load Wafer Data<br>
+                    data = DataPipeline.load_wafer_scans('./data')<br>
+                    model.fit(data.train, epochs=50)<br>
+                    print("Model Accuracy: 98.5%")
+                 </div>
+                 
+                 <div class="relative z-10 text-center">
+                    <div class="relative w-48 h-48 mx-auto mb-6 flex items-center justify-center">
+                        <div class="absolute inset-0 border border-purple-500/30 rounded-full animate-[spin_10s_linear_infinite]"></div>
+                        <div class="absolute inset-4 border border-pink-500/30 rounded-full animate-[spin_15s_linear_infinite_reverse]"></div>
+                        <i data-lucide="network" class="w-20 h-20 text-white relative z-10"></i>
+                    </div>
+                    <span class="text-purple-200 font-mono text-sm bg-purple-900/50 px-4 py-2 rounded">Training in Progress...</span>
+                 </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 px-6 max-w-7xl mx-auto border-t border-white/5">
+        <h3 class="text-2xl font-bold mb-6">Related Services</h3>
+        <div id="recommendation-engine"></div>
+    </section>
+
+    <section class="py-20 bg-zinc-900/20 text-center" id="inquiry">
+        <div class="max-w-3xl mx-auto px-6">
+            <h2 class="text-3xl font-bold mb-4">Enroll Now</h2>
+            <p class="text-gray-400 mb-8">Request the full syllabus or register for the next cohort.</p>
+            
+            <div class="glass-panel p-8 rounded-xl text-left">
+                <div class="border-2 border-dashed border-white/10 rounded-lg h-64 flex flex-col items-center justify-center bg-black/50 text-gray-500 hover:border-purple-500/50 transition cursor-pointer">
+                    <i data-lucide="file-text" class="w-10 h-10 mb-2 opacity-50"></i>
+                    <span>Google Form Embed Area</span>
+                 </div>
+            </div>
+        </div>
+    </section>
+
+    <div id="footer-container"></div>
+    <script src="main.js"></script>
+</body>
+</html>
